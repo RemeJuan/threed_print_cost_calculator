@@ -41,20 +41,24 @@
   - `calculator_preferences_repository.dart`
 - Settings persist in the Sembast main store via `lib/database/repositories/settings_repository.dart`.
 - Materials, printers, and history use named stores keyed by `DBName` enums/helpers in `lib/database/`.
+- Material IDs are stable Sembast record keys: repository creates generate a new key only from an empty model ID, and edits require a matching existing key. CSV upsert and backup restore use separate identity-preserving paths; rekeying or merging requires explicit reference migration.
 - Batch quote labour inputs live in batch state (setup minutes) and item state (per-unit minutes); saved history snapshots preserve those inputs and the calculated labour breakdown. Missing labour keys in older snapshots read as zero without recomputing their stored totals. CSV/XLSX use distinct labour columns; their existing Setup Fee denotes fixed Additional cost, not setup labour time.
 - Startup migrations run in `lib/startup.dart` after first frame; current startup work rebuilds printer/history indexes and migrates legacy history material data.
+- History search postings retain the original Sembast key type. History search rebuild migration v2 replaces populated legacy string-key postings without changing persisted history record keys; repository paging deduplicates by typed key identity.
 - `SharedPreferences` stores lighter app flags and non-premium preferences; premium overrides and quota-sensitive counters live in `PremiumLocalStore`.
 - `PremiumLocalStore.write` and `PremiumLocalStore.delete` throw `StateError` when SharedPreferences persistence fails; callers must handle those failures.
 - Android Auto Backup rules currently include the app-private root for cloud and device transfer. Keep them unchanged until a destructive backup/restore test verifies which persisted data must survive; classify databases, preferences, secure values, and rebuildable files before narrowing scope.
 
 ## Premium gating approach
 
+- RevenueCat Flutter SDK and UI are pinned together to 12.0.0. This requires Flutter 3.41 / Dart 3.11 or newer, Android API 24 or newer, and Swift Package Manager for iOS/macOS (CocoaPods support was removed). The app already uses SPM and Android `minSdkVersion 24`. Leaving `entitlementVerificationMode` unset uses the native informational default. See the [upstream changelog](https://github.com/RevenueCat/purchases-flutter/blob/main/CHANGELOG.md).
 - RevenueCat configured in `lib/main.dart` through `Purchases.configure(...)` before app bootstrap.
 - Premium state source of truth lives in `lib/purchases/premium_state_notifier.dart`.
 - `premiumStateProvider` subscribes to `RevenueCatPurchasesGateway.watchPremiumState()` and fetches initial state through `fetchPremiumState()`.
 - `PremiumAccessPolicy` centralizes promo visibility and feature/quota access decisions; `premiumAccessPolicyProvider` is the UI/service gate.
 - `premiumLocalStoreProvider` exposes encrypted local storage for premium/quota-sensitive keys. Secure-store preload/write/delete failures are reported through Flutter error reporting but should not abort app startup.
 - Local test override path exists in `PremiumStateNotifier` using `PremiumLocalStore` and `lib/shared/test_tools/test_data_service.dart`.
+- Expired local test overrides fall back to gateway-backed access immediately. Cleanup failures are logged without an unhandled asynchronous error; cleanup retries on a later provider rebuild, not continuously, and disposal suppresses refresh/logging from the pending cleanup.
 - App shell gating happens in `lib/app/app_page.dart`:
   - Materials tab opens for all users; free tier enforcement happens through policy quota limits.
   - History tab visibility depends on `PremiumAccessPolicy` (free users see active limited history, not a teaser).
@@ -70,7 +74,7 @@
 - `AppLogger` (`lib/core/logging/app_logger.dart`) centralizes logging with levels (`debug`, `info`, `warn`, `error`), categories (`db`, `provider`, `ui`, `migration`, `billing`), optional context maps, and error/stackTrace fields.
 - Default sink is `DebugPrintAppLogSink`; tests can override via `appLogSinkProvider` to capture events.
 - Replaces bare `debugPrint` calls across the codebase. Currently adopted in:
-  - `HistoryPagedNotifier`, `HistorySearchIndexHelpers`, `PrinterIndexHelpers` — history index/migration paths
+  - `HistoryPagedNotifier`, `HistorySearchIndexHelpers`, `PrinterIndexHelpers` — history index/migration paths; search and printer postings retain typed Sembast keys, with v2 rebuild migrations for legacy stringified postings
   - `PremiumStateNotifier` — premium fetch error path
   - `BatchQuoteSaveService` — batch quote save failure path
   - `openUrl` (help support) and `openAppStoreForPlatform` (update checker) — URL launch failure fallback
@@ -118,7 +122,7 @@
 
 - Dependency maintenance (2026-10-17): Firebase Core 5 / Analytics 13 / App Check 0.5 / Functions 7 use Firebase Android BoM 35 and Apple SDK 13. Android already meets the required API 24 minimum; App Check startup uses `providerAndroid: AndroidPlayIntegrityProvider()`.
 - Flutter is pinned to 3.50.0 in `.fvmrc`, with iOS deployment target 15.6. iOS plugin dependencies use Swift Package Manager; the generated local Flutter package and resolved Swift packages are wired through `ios/Runner.xcodeproj`. CocoaPods integration is removed. Android uses AGP 9.1.1, Gradle 9.3.1, and Kotlin 2.4.0. Keep `android.builtInKotlin=false` and `android.newDsl=false` until a separate [built-in Kotlin migration](https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers) validates compatible plugins and an Android build.
-- The Android build's Kotlin compatibility check still flags `cloud_functions`, `firebase_analytics`, `firebase_app_check`, `firebase_core`, `patrol`, `purchases_ui_flutter`, and `sentry_flutter` after this dependency refresh. Recheck these plugins when revisiting built-in Kotlin.
+- The Android build's Kotlin compatibility check still flags `patrol` and `purchases_ui_flutter` after the RevenueCat 12 dependency refresh. Recheck these plugins when revisiting built-in Kotlin.
 - Sentry Flutter is on 10.x, using Swift Package Manager on iOS. Check Android minimum device support before releasing changes that raise the required API level.
 
 - GitHub Actions:
