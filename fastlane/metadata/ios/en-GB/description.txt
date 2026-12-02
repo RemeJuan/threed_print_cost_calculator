@@ -25,6 +25,8 @@ Free is designed to be genuinely useful. You can cost real prints, save key data
 
 You can also hide controls, tabs, and pricing details you do not use, so the app stays simpler for your workflow while calculations remain accurate underneath.
 
+Use Customer View to show a customer the final price for a single print or a batch. Add your business name and decide which item and cost details to show.
+
 Premium adds tools for scale, pricing control, and faster workflows:
 
 • Unlimited materials

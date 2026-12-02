@@ -25,6 +25,8 @@ La versione gratuita è pensata per essere davvero utile. Puoi calcolare stampe 
 
 Puoi anche nascondere controlli, schede e dettagli di prezzo che non usi, così l'app resta più semplice per il tuo flusso di lavoro mentre i calcoli rimangono accurati sotto il cofano.
 
+Vista cliente ti permette di mostrare ai clienti il prezzo finale di una singola stampa o di un batch. Aggiungi il nome della tua attività e scegli quali dettagli di articoli e costi mostrare.
+
 Premium aggiunge strumenti per più volume, più controllo sui prezzi e flussi di lavoro più rapidi:
 
 • Materiali illimitati

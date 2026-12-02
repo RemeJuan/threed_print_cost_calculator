@@ -25,6 +25,8 @@ La version gratuite est pensée pour être réellement utile. Vous pouvez chiffr
 
 Vous pouvez aussi masquer les contrôles, onglets et détails de prix que vous n'utilisez pas, afin que l'app reste plus simple pour votre flux de travail tout en conservant des calculs précis en arrière-plan.
 
+La Vue client permet de présenter à vos clients le prix final d’une impression seule ou d’un lot. Ajoutez le nom de votre entreprise et choisissez les détails des articles et des coûts à afficher.
+
 Premium ajoute des outils pour plus de volume, plus de contrôle tarifaire et des flux de travail plus rapides :
 
 • Matériaux illimités

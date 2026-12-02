@@ -25,6 +25,8 @@ O plano gratuito foi feito para ser realmente útil. Você pode calcular impress
 
 Você também pode ocultar controles, abas e detalhes de preço que não usa, para que o app fique mais simples para o seu fluxo de trabalho enquanto os cálculos continuam precisos por baixo.
 
+A Vista do cliente permite mostrar aos clientes o preço final de uma impressão individual ou de um lote. Adicione o nome da sua empresa e escolha quais detalhes de itens e custos exibir.
+
 O Premium adiciona ferramentas para mais volume, mais controle de preços e fluxos mais rápidos:
 
 • Materiais ilimitados

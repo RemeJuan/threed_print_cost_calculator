@@ -25,6 +25,8 @@ Die kostenlose Version ist bewusst wirklich nützlich. Sie können echte Drucke 
 
 Sie können außerdem Bedienelemente, Tabs und Preisdetails ausblenden, die Sie nicht nutzen, damit die App für Ihren Ablauf einfacher bleibt und die Berechnungen darunter weiterhin präzise bleiben.
 
+Die Kundenansicht zeigt Kunden den Endpreis für einen einzelnen Druck oder einen Stapel. Fügen Sie Ihren Firmennamen hinzu und wählen Sie, welche Artikel- und Kostendetails angezeigt werden.
+
 Premium ergänzt Werkzeuge für mehr Volumen, mehr Preiskontrolle und schnellere Abläufe:
 
 • Unbegrenzte Materialien
