@@ -1,15 +1,15 @@
 ## [Unreleased]
 
-### Added
-- Added hands-on labour costing for batch quotes, with setup time once per batch and per-item time scaled by quantity. Labour breakdowns appear in saved history and exports.
+## [3.5.0] - 2026-11-30
 
-### Changed
-- Refined Customer View with a prominent final price, compact grouped breakdowns and layouts adapted for phones and tablets.
-- Customer View cost breakdown can now be enabled or hidden independently; existing per-cost visibility choices remain available.
+### Added
+- Added Customer View to calculator and batch results, with a prominent final price and optional item and cost breakdowns in layouts designed for phones and tablets.
+- Enable and preview Customer View in Interface settings. Add a business name and choose which cost rows and item details customers can see. Internal details are hidden by default.
 
 ### Fixed
-- Fixed deleting materials imported from CSV, including materials imported before the fix.
-- Updated the email integration to retain Android attachments while the mail app uploads them.
+- Fixed deletion of CSV-imported materials, including older imports where deleting one material could remove the wrong entry.
+- Fixed loading saved calculations so missing settings use the calculator's current defaults.
+- G-code imports now show an error when a selected file can't be read, and an older import won't interrupt a newer one.
 
 ## [3.4.4] - 2026-11-15
 
@@ -30,6 +30,9 @@
 
 ### Changed
 - Improved G-code import compatibility, including support for files with valid G-code commands even when expected metadata is missing.
+
+### Fixed
+- Fixed Android email attachments going missing before the mail app could upload them.
 
 ## [3.4.0] - 2026-09-21
 
@@ -331,6 +334,7 @@
 ### Added
 - Added in-app update checker
 
+[3.5.0]: https://github.com/RemeJuan/threed_print_cost_calculator/compare/3.4.4...3.5.0
 [3.4.2]: https://github.com/RemeJuan/threed_print_cost_calculator/compare/3.4.0...3.4.2
 [3.4.4]: https://github.com/RemeJuan/threed_print_cost_calculator/compare/3.4.2...3.4.4
 [3.4.0]: https://github.com/RemeJuan/threed_print_cost_calculator/compare/3.3.4...3.4.0
