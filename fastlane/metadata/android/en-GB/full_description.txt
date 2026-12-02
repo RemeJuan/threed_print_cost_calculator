@@ -25,6 +25,8 @@ Calculate real jobs, save core data, review recent work, and cost small batches 
 
 You can also hide controls, tabs, and pricing details you do not use, so the app stays simpler for your workflow while calculations remain accurate underneath.
 
+Use Customer View to show a customer the final price for a single print or a batch. Add your business name and decide which item and cost details to show.
+
 Premium features
 
 Premium is for higher volume work, faster workflows, and business pricing tools.

@@ -1,3 +1,3 @@
-Ajoutez les coûts de travail manuel aux devis par lots ; ils sont enregistrés dans l’historique et inclus dans les exports.
-Créez imprimantes et matériaux lors de la préparation d’un devis et consultez un détail plus clair des coûts de travail et d’électricité.
-Améliorations de l’import G-code, des tarifs d’électricité décimaux et de l’affichage sur petits écrans.
+La Vue client affiche le prix final d’une impression seule ou d’un lot, sans révéler les coûts internes par défaut. Activez-la dans les réglages de l’interface, ajoutez le nom de votre entreprise et choisissez les détails des articles et des coûts à afficher.
+
+Correction de la suppression des matériaux importés depuis un fichier CSV et du chargement des calculs enregistrés dont les paramètres sont manquants.

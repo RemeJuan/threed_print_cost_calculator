@@ -25,6 +25,8 @@ Calcola lavori reali, salva i dati principali, rivedi i lavori recenti e gestisc
 
 Puoi anche nascondere controlli, schede e dettagli di prezzo che non usi, così l'app resta più semplice per il tuo flusso di lavoro mentre i calcoli rimangono accurati sotto il cofano.
 
+Vista cliente ti permette di mostrare ai clienti il prezzo finale di una singola stampa o di un batch. Aggiungi il nome della tua attività e scegli quali dettagli di articoli e costi mostrare.
+
 Funzionalità Premium
 
 Premium è pensato per più volume, flussi più rapidi e strumenti di prezzo per il business.

@@ -1,3 +1,3 @@
-Aggiungi i costi del lavoro manuale ai preventivi in batch: vengono salvati nella cronologia e inclusi nelle esportazioni.
-Crea stampanti e materiali mentre prepari un preventivo e consulta una ripartizione più chiara dei costi di lavoro ed elettricità.
-Migliorati l’importazione G-code, le tariffe elettriche decimali e il layout sugli schermi piccoli.
+Vista cliente mostra il prezzo finale di una singola stampa o di un batch, senza esporre i costi interni per impostazione predefinita. Attivala nelle impostazioni dell’interfaccia, aggiungi il nome della tua attività e scegli quali dettagli di articoli e costi mostrare.
+
+Risolti l’eliminazione dei materiali importati da CSV e il caricamento dei calcoli salvati con impostazioni mancanti.

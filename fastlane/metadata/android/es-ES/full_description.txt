@@ -25,6 +25,8 @@ Calcule trabajos reales, guarde datos clave, revise trabajos recientes y gestion
 
 También puede ocultar controles, pestañas y detalles de precios que no use, para que la app se adapte mejor a su flujo de trabajo mientras los cálculos siguen siendo precisos por debajo.
 
+La Vista del cliente le permite mostrar a sus clientes el precio final de una impresión individual o de un lote. Añada el nombre de su negocio y elija qué detalles de los artículos y costes mostrar.
+
 Funciones Premium
 
 Premium está pensado para más volumen, flujos más rápidos y herramientas de precios para el negocio.

@@ -23,6 +23,8 @@ Recursos gratuitos
 
 Calcule trabalhos reais, salve dados principais, revise trabalhos recentes e monte pequenos lotes sem conta nem assinatura.
 
+A Vista do cliente permite mostrar aos clientes o preço final de uma impressão individual ou de um lote. Adicione o nome da sua empresa e escolha quais detalhes de itens e custos exibir.
+
 Recursos Premium
 
 O Premium é para mais volume, fluxos mais rápidos e ferramentas de precificação para o negócio.
