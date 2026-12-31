@@ -32,8 +32,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/firebase/firebase-ios-sdk",
       "state" : {
-        "revision" : "efad2b784dfae43404dc1fcfdf272981b235e71f",
-        "version" : "13.2.0"
+        "revision" : "5ecd830ad336a187db05d245ac33297ba863942a",
+        "version" : "13.3.0"
       }
     },
     {
@@ -131,8 +131,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/RevenueCat/purchases-hybrid-common.git",
       "state" : {
-        "revision" : "7737fd0469b0f3f1ca3b9229c44423800c7ae24a",
-        "version" : "21.0.0"
+        "revision" : "cbc7702b26dbc42ef8bfac933acb2bc188d4ea51",
+        "version" : "21.9.0"
       }
     },
     {
@@ -140,8 +140,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/RevenueCat/purchases-ios-spm",
       "state" : {
-        "revision" : "a835ead7b1b0439864e2450e17c08be193aec473",
-        "version" : "5.103.2"
+        "revision" : "c280250f48cf57f1d47332aba22a76ef47d3ceb9",
+        "version" : "5.110.0"
       }
     },
     {
@@ -149,8 +149,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/GoogleCloudPlatform/recaptcha-enterprise-mobile-sdk.git",
       "state" : {
-        "revision" : "85588690041e63784be7bcb4b631c32565127ba2",
-        "version" : "18.9.1"
+        "revision" : "e6c3d45bde531d74aa4bfb22a55f22a1ca48b90d",
+        "version" : "18.10.0"
       }
     },
     {
@@ -158,8 +158,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/getsentry/sentry-apple-binaries",
       "state" : {
-        "revision" : "9c878c9f292022e8f06890890e367572046216f6",
-        "version" : "9.36.0"
+        "revision" : "62e6723315039a7a7e210367befc3ab227d55d33",
+        "version" : "9.37.0"
       }
     },
     {
@@ -167,8 +167,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/googleads/swift-package-manager-google-mobile-ads",
       "state" : {
-        "revision" : "f6308a186913b186bdc8baf87d098206ecd75ace",
-        "version" : "13.12.0"
+        "revision" : "1e305d74a0edcc8d74f7f2cae7a267e36d722ca2",
+        "version" : "13.13.0"
       }
     },
     {
