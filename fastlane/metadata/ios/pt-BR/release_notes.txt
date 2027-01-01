@@ -1,3 +1,1 @@
-Vista do cliente mostra o preço final de uma impressão individual ou de um lote, sem exibir os custos internos por padrão. Ative-a nas configurações da interface, adicione o nome da sua empresa e escolha quais detalhes de itens e custos exibir.
-
-Corrigidos a exclusão de materiais importados por CSV e o carregamento de cálculos salvos com configurações ausentes.
+Manutenção geral e correções de bugs.

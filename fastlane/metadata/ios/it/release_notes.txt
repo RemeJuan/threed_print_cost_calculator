@@ -1,3 +1,1 @@
-Vista cliente mostra il prezzo finale di una singola stampa o di un batch, senza esporre i costi interni per impostazione predefinita. Attivala nelle impostazioni dell’interfaccia, aggiungi il nome della tua attività e scegli quali dettagli di articoli e costi mostrare.
-
-Risolti l’eliminazione dei materiali importati da CSV e il caricamento dei calcoli salvati con impostazioni mancanti.
+Manutenzione generale e correzione di bug.

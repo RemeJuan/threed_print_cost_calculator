@@ -1,3 +1,1 @@
-La Vue client affiche le prix final d’une impression seule ou d’un lot, sans révéler les coûts internes par défaut. Activez-la dans les réglages de l’interface, ajoutez le nom de votre entreprise et choisissez les détails des articles et des coûts à afficher.
-
-Correction de la suppression des matériaux importés depuis un fichier CSV et du chargement des calculs enregistrés dont les paramètres sont manquants.
+Maintenance générale et corrections de bugs.

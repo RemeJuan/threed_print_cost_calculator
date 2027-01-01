@@ -1,3 +1,1 @@
-Die Kundenansicht zeigt den Endpreis für einen einzelnen Druck oder einen Stapel, ohne standardmäßig interne Kosten offenzulegen. Aktiviere sie in den Interface-Einstellungen, füge deinen Firmennamen hinzu und wähle aus, welche Artikel- und Kostendetails angezeigt werden.
-
-Das Löschen von CSV-importierten Materialien und das Laden gespeicherter Berechnungen mit fehlenden Einstellungen wurden behoben.
+Allgemeine Wartungsarbeiten und Fehlerbehebungen.
