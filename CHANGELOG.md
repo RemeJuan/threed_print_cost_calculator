@@ -1,5 +1,10 @@
 ## [Unreleased]
 
+## [3.5.1] - 2027-01-01
+
+### Changed
+- General maintenance and bug fixes.
+
 ## [3.5.0] - 2026-11-30
 
 ### Added

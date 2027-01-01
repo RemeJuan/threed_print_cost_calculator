@@ -1,3 +1,1 @@
-New Customer View shows the final price for a single print or a batch without exposing internal costs by default. Enable it in Interface settings, add your business name and choose which item and cost details to display.
-
-Fixed deletion of CSV-imported materials and loading of saved calculations with missing settings.
+General maintenance and bug fixes.
