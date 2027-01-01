@@ -6,6 +6,7 @@ Current gate journeys:
 
 1. `free_core_calculation_journey_test.dart`
 2. `premium_calculate_save_history_journey_test.dart`
+3. `startup_app_check_journey_test.dart` boots the real `main()` and fails if the post-first-frame startup tasks (Firebase App Check activation, analytics collection) report any error. The other journeys use `IntegrationTestHarness` and never run that startup path. Startup errors are caught and reported, so the app stays up and only this journey goes red.
 
 ## Local validation
 

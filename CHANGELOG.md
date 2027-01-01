@@ -1,5 +1,10 @@
 ## [Unreleased]
 
+## [3.5.2] - 2027-01-01
+
+### Fixed
+- Fixed the app crashing on launch on some Android devices. Firebase App Check now uses matching package versions.
+
 ## [3.5.1] - 2027-01-01
 
 ### Changed
